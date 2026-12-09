@@ -84,7 +84,7 @@ footer{text-align:center;color:#d6a9c2;margin-top:52px;font-size:.95rem}
     <button class="btn" id="go" type="button">Make a wish 🕯️</button>
     <div class="stamp" id="stamp" role="status"></div>
   </section>
-  <footer>Made with 💗 by Crish, with a suspicious amount of effort, just for you</footer>
+  <footer>Made with 💗 by Crish for my princess, with a suspicious amount of effort, just for you</footer>
 </main>
 <script>
 (function(){
@@ -97,7 +97,7 @@ footer{text-align:center;color:#d6a9c2;margin-top:52px;font-size:.95rem}
   function start(){if(started)return;started=true;next();}
   if('IntersectionObserver' in window){new IntersectionObserver(function(e,o){if(e[0].isIntersecting){start();o.disconnect();}},{threshold:.4}).observe(document.getElementById('chat'));}else{start();}
   function burst(x,y){if(still)return;for(var n=0;n<26;n++){var h=document.createElement('span');h.className='h';h.textContent=['💗','💖','🩷','💕','✨'][n%5];h.style.left=x+'px';h.style.top=y+'px';document.body.appendChild(h);(function(h){var a=Math.random()*Math.PI*2,r=80+Math.random()*190;requestAnimationFrame(function(){requestAnimationFrame(function(){h.style.transform='translate('+Math.cos(a)*r+'px,'+(Math.sin(a)*r-120)+'px) scale('+(.7+Math.random())+')';h.style.opacity='0';});});setTimeout(function(){h.remove()},1700);})(h);}}
-  var ms=['Wish granted. You’re already the best part of this page 💗','Fair warning: you look this good every day, not just on birthdays 🩷','Whatever you wished for, I’m rooting for it 💕','Save me a slice of cake? I’ll behave. Mostly 😉','Crish + Sano. Sounds good together, right? 💖'],m=0;
+  var ms=['Wish granted. Now you owe me a smile 💗','Crish + Sano. Sounds good together, right? 💖','Fair warning: you look this good every day, not just on birthdays 🩷','Whatever you wished for, I hope it’s me 😉','I’d say happy birthday to the prettiest girl I know, but I only know one 💗'],m=0;
   document.getElementById('go').addEventListener('click',function(e){
     var r=e.currentTarget.getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2);
     var s=document.getElementById('stamp');s.textContent=ms[m%ms.length];m++;s.style.display='inline-block';s.style.animation='none';void s.offsetWidth;s.style.animation='';e.currentTarget.textContent='Another wish 💫';
